@@ -1,0 +1,184 @@
+file,split,class,issue
+skin_cls\train\Acne\acne-399_jpeg_jpg.rf.c04ded8ff8bab1ec8a920e19e5b99766.jpg,train,Acne,BlurDetected
+skin_cls\train\Acne\acne-419_jpeg_jpg.rf.0b90ced589150b1de19b3f4a725cac4f.jpg,train,Acne,BlurDetected
+skin_cls\train\Acne\acne-419_jpeg_jpg.rf.78810ca17034c5cdd3c8a26dcba585c9.jpg,train,Acne,SevereOverexposure
+skin_cls\train\Acne\acne-453_jpeg_jpg.rf.1a8e0c92f7ececc687c2dab51fff3e2d.jpg,train,Acne,BlurDetected
+skin_cls\train\Acne\acne-open-comedo-14.jpg,train,Acne,Exact Duplicate of skin_cls\train\Acne\acne-closed-comedo-003.jpg
+skin_cls\train\Chickenpox\12_VI-chickenpox (27).jpg,train,Chickenpox,Exact Duplicate of skin_cls\train\Chickenpox\10_VI-chickenpox (27).jpg
+skin_cls\train\Chickenpox\143_VI-chickenpox (20).jpg,train,Chickenpox,Exact Duplicate of skin_cls\train\Chickenpox\103_VI-chickenpox (20).jpg
+skin_cls\train\Chickenpox\14_VI-chickenpox (20).jpg,train,Chickenpox,Exact Duplicate of skin_cls\train\Chickenpox\132_VI-chickenpox (20).jpg
+skin_cls\train\Chickenpox\167_VI-chickenpox (12).jpg,train,Chickenpox,Exact Duplicate of skin_cls\train\Chickenpox\101_VI-chickenpox (12).jpg
+skin_cls\train\Chickenpox\169_VI-chickenpox (8).jpg,train,Chickenpox,Exact Duplicate of skin_cls\train\Chickenpox\145_VI-chickenpox (8).jpg
+skin_cls\train\Chickenpox\53_VI-chickenpox (2).jpeg,train,Chickenpox,Exact Duplicate of skin_cls\train\Chickenpox\4_VI-chickenpox (2).jpeg
+skin_cls\train\Chickenpox\56_VI-chickenpox (15).jpg,train,Chickenpox,Exact Duplicate of skin_cls\train\Chickenpox\141_VI-chickenpox (15).jpg
+skin_cls\train\Chickenpox\6_VI-chickenpox (3).jpeg,train,Chickenpox,Exact Duplicate of skin_cls\train\Chickenpox\134_VI-chickenpox (3).jpeg
+skin_cls\train\Chickenpox\72_VI-chickenpox (27).jpg,train,Chickenpox,Exact Duplicate of skin_cls\train\Chickenpox\10_VI-chickenpox (27).jpg
+skin_cls\train\Chickenpox\81_VI-chickenpox (20).jpg,train,Chickenpox,Exact Duplicate of skin_cls\train\Chickenpox\132_VI-chickenpox (20).jpg
+skin_cls\train\Chickenpox\93_VI-chickenpox (12).jpg,train,Chickenpox,Exact Duplicate of skin_cls\train\Chickenpox\101_VI-chickenpox (12).jpg
+skin_cls\train\Chickenpox\CHP_02_01_12_jpg.rf.6553368a63bb31356abec96c3e77d385.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_02_02_12_jpg.rf.223a6fbfd0c6904bbac81992cb03cd73.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_03_01_12_jpg.rf.38f03fe335125d113e7a0179734ce51f.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_03_01_7_jpg.rf.690be4325b519c3dda5b98e9685e790d.jpg,train,Chickenpox,LowSaturation
+skin_cls\train\Chickenpox\CHP_04_01_12_jpg.rf.098f0cfa3e66570793888331d02d93ed.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_04_01_13_jpg.rf.55210cbe51e4671c4dccfe3d17da0693.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_04_02_13_jpg.rf.34ee6067b4979d785703c55d514f915a.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_04_03_13_jpg.rf.a9f694f5427a00f31f7796846845e0a2.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_04_04_13_jpg.rf.30c0f5a90e767f36f454434c29f6e19c.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_04_05_12_jpg.rf.14cbe99096a0290e411ec5fc28feb061.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_04_05_13_jpg.rf.c156879a59ef352f09dd7909e4a760be.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_05_01_12_jpg.rf.d20aa9bcabf89c9d152602b10c49ad39.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_06_02_12_jpg.rf.864473e4e16bcb38d399feccc6d21cd2.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_07_01_7_jpg.rf.f8af0bfef452e31323e17adab363df70.jpg,train,Chickenpox,LowSaturation
+skin_cls\train\Chickenpox\CHP_08_02_12_jpg.rf.f01684580a0310ceedc0c65e4b05e13d.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_09_01_12_jpg.rf.7037a0bfe19d82b08b3dab81f6faa3fa.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_10_01_12_jpg.rf.3a1b44cd529b2191050fd67d49e34f3a.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_10_01_12_jpg.rf.3a1b44cd529b2191050fd67d49e34f3a.jpg,train,Chickenpox,HighBrightness
+skin_cls\train\Chickenpox\CHP_10_01_12_jpg.rf.3a1b44cd529b2191050fd67d49e34f3a.jpg,train,Chickenpox,SevereOverexposure
+skin_cls\train\Chickenpox\CHP_10_01_13_jpg.rf.367836cabb978c8986c24c8facc80876.jpg,train,Chickenpox,SevereOverexposure
+skin_cls\train\Chickenpox\CHP_10_01_1_jpg.rf.bc6ae3f3bc876ed166722ddb3e79e292.jpg,train,Chickenpox,SevereOverexposure
+skin_cls\train\Chickenpox\CHP_10_01_2_jpg.rf.b3e81dca5e3c4dd6fd07125ab28b9afb.jpg,train,Chickenpox,SevereOverexposure
+skin_cls\train\Chickenpox\CHP_10_01_4_jpg.rf.e28cd879bc8518ed39709a09af537396.jpg,train,Chickenpox,SevereOverexposure
+skin_cls\train\Chickenpox\CHP_10_01_9_jpg.rf.c9cc52cb243c3eab05ab04499eb59a3a.jpg,train,Chickenpox,SevereOverexposure
+skin_cls\train\Chickenpox\CHP_10_01_jpg.rf.22bf5185f29d9a6a55b8fd01d36fe483.jpg,train,Chickenpox,Exact Duplicate of skin_cls\train\Chickenpox\CHP_10_01_4_jpg.rf.e28cd879bc8518ed39709a09af537396.jpg
+skin_cls\train\Chickenpox\CHP_14_01_12_jpg.rf.7c4d7b041a15fae7afd26e8f268be790.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_14_02_12_jpg.rf.3ffebde61f4ff6f91a26a15b5906d100.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_15_01_12_jpg.rf.15cfebb183c870f92b2a105e999ed0a1.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_15_02_12_jpg.rf.d040a755fe55db6fc3333affcc21b5eb.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_16_01_12_jpg.rf.56d82c772f022818f6141df7004cabab.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_16_02_12_jpg.rf.dcf162b8af36f1627a28db6eb2a04c7c.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_17_01_12_jpg.rf.e13fbc3499c07b4699e5aa2b65e72162.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_20_01_12_jpg.rf.2a1af3c253afca5b50e429d7bc29b3e8.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_22_01_12_jpg.rf.d876efa623e06f6d173e9302e52f108c.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_24_01_12_jpg.rf.e93fa18d547a94b3d10bfab4555ff694.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_25_01_12_jpg.rf.a9d2e5ccae2a052c914e6d6cfbb6f8ef.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_25_01_13_jpg.rf.f4582596c01eca16cbfa8bc7c2c1bae3.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_25_01_6_jpg.rf.924b486b2049c86913c64f0cb6bc4098.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_25_01_8_jpg.rf.cc46bc3381d3e44194e6b0c31f38de78.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_25_01_jpg.rf.88b8fda0e44dec4644138ac642f926dc.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_26_01_12_jpg.rf.d8a9fc1f59dda3a0742fa42f0ac5397b.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_29_01_12_jpg.rf.96ff8a6f1b926d3f0d0ac1a8d260bba0.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_30_01_12_jpg.rf.1e245ca7bf79b41a3529219be55c0976.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_31_01_13_jpg.rf.c0c8b65c7d021a37aabb3bbcd087acfb.jpg,train,Chickenpox,SevereOverexposure
+skin_cls\train\Chickenpox\CHP_32_01_12_jpg.rf.fd59ddc105da916098d440370cb346a8.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_32_01_7_jpg.rf.a09c0da8b093634c38e1666c974b9c2c.jpg,train,Chickenpox,LowSaturation
+skin_cls\train\Chickenpox\CHP_34_01_12_jpg.rf.38b739690dc5173a317729f095befc6d.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_35_01_12_jpg.rf.db3b681a22b41cced1fac85ad4b1015d.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_37_01_7_jpg.rf.29dcd939d2e157631bb0f2ec517ba853.jpg,train,Chickenpox,LowSaturation
+skin_cls\train\Chickenpox\CHP_38_01_12_jpg.rf.2b61ce599928ea805976e0db5105f091.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_39_01_7_jpg.rf.a1d83651df4e902da1d0d12c991b3dfe.jpg,train,Chickenpox,LowSaturation
+skin_cls\train\Chickenpox\CHP_40_01_12_jpg.rf.6e13cc5a7baff3d7d3bbe09a024dc180.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_41_01_12_jpg.rf.dc6e684f1f82261813703f610b75957e.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_42_01_12_jpg.rf.5835cee4ed7960218b0d188ce2b18293.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_43_01_13_jpg.rf.7bc487fc7e6a87f7997cbfa7246aa9d6.jpg,train,Chickenpox,SevereOverexposure
+skin_cls\train\Chickenpox\CHP_44_01_12_jpg.rf.693500eabccf3c72148655eab9c2763f.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_45_01_12_jpg.rf.0e3247db437748a1074d0f63e2d2972d.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_48_01_12_jpg.rf.a0afe5ad77741ddb002148e7eb0e75c9.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_51_01_12_jpg.rf.33bb75be9a97a2c8b855aa39fcf113b7.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_51_02_12_jpg.rf.aeaa01acc014894caa1949df755cc19d.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_52_01_12_jpg.rf.990eac664bb5a6438ba1745467d10daf.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_52_01_7_jpg.rf.c667da1f556344fbe0af4fbe52db11f7.jpg,train,Chickenpox,LowSaturation
+skin_cls\train\Chickenpox\CHP_52_02_12_jpg.rf.2ff3efa2f84d30774bf338b3d8873422.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_52_02_7_jpg.rf.ff69ce05dcab3255f51bbaf990f8698d.jpg,train,Chickenpox,LowSaturation
+skin_cls\train\Chickenpox\CHP_54_01_13_jpg.rf.e816fd44ff315257c3331be7983451a1.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_54_02_12_jpg.rf.083957af4c9fda18e4daeac964fcdb59.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_55_01_12_jpg.rf.47b5b73568892dfede3737cc4864d81e.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_55_01_7_jpg.rf.783790abedb51e451ee4f152d2aca01c.jpg,train,Chickenpox,LowSaturation
+skin_cls\train\Chickenpox\CHP_56_01_12_jpg.rf.81185700048a8056ca69c53c50034ded.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_56_01_7_jpg.rf.2e01ffa1437bb15d9eb6e555eacf36a1.jpg,train,Chickenpox,LowSaturation
+skin_cls\train\Chickenpox\CHP_57_01_12_jpg.rf.b9588c3ab8ba8a7be2a93791cb9828e9.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_57_01_7_jpg.rf.af3ccfdacd0acb052c274c106260651c.jpg,train,Chickenpox,LowSaturation
+skin_cls\train\Chickenpox\CHP_58_01_12_jpg.rf.1cfcced2b8f3f95bfa7303d2e72fa8e6.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_59_01_7_jpg.rf.10d72b90b09df2891f7a20d03ce2264e.jpg,train,Chickenpox,LowSaturation
+skin_cls\train\Chickenpox\CHP_60_01_12_jpg.rf.e17fe4a0212889284c9b7cf250989ec7.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_60_01_13_jpg.rf.69b56a61d65eaaa2230b51ba46ff6fea.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Chickenpox\CHP_62_01_12_jpg.rf.7519049eb055c0e3c7a4e7d9d9c5ecf5.jpg,train,Chickenpox,BlurDetected
+skin_cls\train\Eczema\eczema-acute-13.jpg,train,Eczema,Exact Duplicate of skin_cls\train\Eczema\eczema-acute-12.jpg
+skin_cls\train\Eczema\eczema-hand-1.jpg,train,Eczema,Exact Duplicate of skin_cls\train\Eczema\eczema-acute-1.jpg
+skin_cls\train\Eczema\eczema-hand-96.jpg,train,Eczema,Exact Duplicate of skin_cls\train\Eczema\eczema-hand-95.jpg
+skin_cls\train\Eczema\eczema-leg-2.jpg,train,Eczema,Exact Duplicate of skin_cls\train\Eczema\eczema-chronic-9.jpg
+skin_cls\train\Eczema\eczema-leg-7.jpg,train,Eczema,Exact Duplicate of skin_cls\train\Eczema\03EczemaExcoriated.jpg
+skin_cls\train\Eczema\eczema-leg-8.jpg,train,Eczema,Exact Duplicate of skin_cls\train\Eczema\03EczemaExcoriated011204.jpg
+skin_cls\train\Ringworm\aug_0_15436_lores.jpg,train,Ringworm,BlurDetected
+skin_cls\train\Ringworm\aug_0_241-1.jpg,train,Ringworm,BlurDetected
+skin_cls\train\Ringworm\aug_0_Cv-1.png,train,Ringworm,ResolutionTooLow
+skin_cls\train\Ringworm\aug_0_f017-012-9780323244756-1.jpg,train,Ringworm,ResolutionTooLow
+skin_cls\train\Ringworm\aug_0_maxresdefault.jpg,train,Ringworm,BlurDetected
+skin_cls\train\Ringworm\aug_0_nejmicm1013871_f1.jpeg,train,Ringworm,BlurDetected
+skin_cls\train\Ringworm\aug_0_Ringworm (7).jpg,train,Ringworm,BlurDetected
+skin_cls\train\Ringworm\aug_0_Ringworm-The-identifying-ring-shaped-rash-2486729.jpg,train,Ringworm,BlurDetected
+skin_cls\train\Ringworm\aug_0_Screenshot 2021-09-14 112150.png,train,Ringworm,BlurDetected
+skin_cls\train\Ringworm\aug_0_Screenshot 2021-09-14 112208.png,train,Ringworm,BlurDetected
+skin_cls\train\Ringworm\aug_0_Screenshot 2021-09-14 112538.png,train,Ringworm,BlurDetected
+skin_cls\train\Ringworm\aug_0_Screenshot 2021-09-14 112621.png,train,Ringworm,BlurDetected
+skin_cls\train\Ringworm\aug_0_Screenshot 2021-09-14 112636.png,train,Ringworm,SevereOverexposure
+skin_cls\train\Ringworm\aug_0_Screenshot 2021-09-14 112650.png,train,Ringworm,BlurDetected
+skin_cls\train\Ringworm\aug_0_Screenshot 2021-09-14 112815.png,train,Ringworm,BlurDetected
+skin_cls\train\Ringworm\aug_0_Screenshot 2021-09-14 112859.png,train,Ringworm,BlurDetected
+skin_cls\train\Ringworm\aug_0_Screenshot 2021-09-14 112937.png,train,Ringworm,BlurDetected
+skin_cls\train\Ringworm\Pasted image (119).png,train,Ringworm,Exact Duplicate of skin_cls\train\Ringworm\Pasted image (118).png
+skin_cls\train\Ringworm\Pasted image (122).png,train,Ringworm,Exact Duplicate of skin_cls\train\Ringworm\Pasted image (114).png
+skin_cls\train\Ringworm\Pasted image (125).png,train,Ringworm,Exact Duplicate of skin_cls\train\Ringworm\Pasted image (123).png
+skin_cls\train\Ringworm\Pasted image (149).png,train,Ringworm,Exact Duplicate of skin_cls\train\Ringworm\Pasted image (112).png
+skin_cls\train\Ringworm\Pasted image (150).png,train,Ringworm,Exact Duplicate of skin_cls\train\Ringworm\Pasted image (115).png
+skin_cls\train\Ringworm\Pasted image (161).png,train,Ringworm,Exact Duplicate of skin_cls\train\Ringworm\Pasted image (115).png
+skin_cls\train\Ringworm\Pasted image (165).png,train,Ringworm,Exact Duplicate of skin_cls\train\Ringworm\Pasted image (120).png
+skin_cls\train\Ringworm\Pasted image (166).png,train,Ringworm,Exact Duplicate of skin_cls\train\Ringworm\Pasted image (106).png
+skin_cls\train\Ringworm\Pasted image (187).png,train,Ringworm,Exact Duplicate of skin_cls\train\Ringworm\Pasted image (180).png
+skin_cls\train\Ringworm\Pasted image (189).png,train,Ringworm,Exact Duplicate of skin_cls\train\Ringworm\Pasted image (185).png
+skin_cls\train\Ringworm\Pasted image (190).png,train,Ringworm,Exact Duplicate of skin_cls\train\Ringworm\Pasted image (111).png
+skin_cls\train\Ringworm\Pasted image (192).png,train,Ringworm,Exact Duplicate of skin_cls\train\Ringworm\Pasted image (104).png
+skin_cls\train\Ringworm\Pasted image (24).png,train,Ringworm,Exact Duplicate of skin_cls\train\Ringworm\Pasted image (20).png
+skin_cls\train\Ringworm\Pasted image (3).png,train,Ringworm,Exact Duplicate of skin_cls\train\Ringworm\Pasted image (152).png
+skin_cls\train\Ringworm\Pasted image (31).png,train,Ringworm,Exact Duplicate of skin_cls\train\Ringworm\Pasted image (151).png
+skin_cls\train\Ringworm\Pasted image (32).png,train,Ringworm,Exact Duplicate of skin_cls\train\Ringworm\Pasted image (127).png
+skin_cls\train\Ringworm\Pasted image (46).png,train,Ringworm,Exact Duplicate of skin_cls\train\Ringworm\Pasted image (13).png
+skin_cls\train\Ringworm\Pasted image (5).png,train,Ringworm,Exact Duplicate of skin_cls\train\Ringworm\Pasted image (45).png
+skin_cls\train\Ringworm\Pasted image (59).png,train,Ringworm,Exact Duplicate of skin_cls\train\Ringworm\Pasted image (44).png
+skin_cls\train\Ringworm\Pasted image (66).png,train,Ringworm,SevereOverexposure
+skin_cls\train\Ringworm\Pasted image (90).png,train,Ringworm,Exact Duplicate of skin_cls\train\Ringworm\Pasted image (185).png
+skin_cls\train\Ringworm\Pasted image (97).png,train,Ringworm,Exact Duplicate of skin_cls\train\Ringworm\Pasted image (11).png
+skin_cls\train\Ringworm\TC_146_03.jpg,train,Ringworm,BlurDetected
+skin_cls\val\Acne\acne-372_jpeg_jpg.rf.ab0be52f202f4792ae8ccc7d57159b55.jpg,val,Acne,BlurDetected
+skin_cls\val\Acne\acne-excoriated-1.jpg,val,Acne,Exact Duplicate of skin_cls\train\Acne\acne-excoriated-2.jpg
+skin_cls\val\Chickenpox\13_VI-chickenpox (22).jpg,val,Chickenpox,Exact Duplicate of skin_cls\train\Chickenpox\46_VI-chickenpox (22).jpg
+skin_cls\val\Chickenpox\CHP_01_01_12_jpg.rf.33e7151e986e082b422c1a588d604797.jpg,val,Chickenpox,BlurDetected
+skin_cls\val\Chickenpox\CHP_06_01_12_jpg.rf.6ff9723b24bd5649be927b083b2505eb.jpg,val,Chickenpox,BlurDetected
+skin_cls\val\Chickenpox\CHP_08_01_12_jpg.rf.336463ae234915e3160b0bf375b6b8c4.jpg,val,Chickenpox,BlurDetected
+skin_cls\val\Chickenpox\CHP_12_01_12_jpg.rf.0a779d3b512c32ad3377709a5b37ffe4.jpg,val,Chickenpox,BlurDetected
+skin_cls\val\Chickenpox\CHP_18_01_12_jpg.rf.845633fda21df296078563623dee0df3.jpg,val,Chickenpox,BlurDetected
+skin_cls\val\Chickenpox\CHP_25_01_7_jpg.rf.6368cb9444fb91a7c51b22c8349ea82a.jpg,val,Chickenpox,LowSaturation
+skin_cls\val\Chickenpox\CHP_39_01_12_jpg.rf.adba5b49fd144b0a705b6ceb2294a8e3.jpg,val,Chickenpox,BlurDetected
+skin_cls\val\Chickenpox\CHP_43_01_12_jpg.rf.7c6ac8bca0aa9c4fcfb05fedbacddd6a.jpg,val,Chickenpox,BlurDetected
+skin_cls\val\Chickenpox\CHP_50_01_12_jpg.rf.f3eb796d6cbe4f5d063a168b7850075b.jpg,val,Chickenpox,BlurDetected
+skin_cls\val\Chickenpox\CHP_54_01_12_jpg.rf.56ebc635f42000fde1ad7cd263e7388a.jpg,val,Chickenpox,BlurDetected
+skin_cls\val\Chickenpox\CHP_59_01_12_jpg.rf.13a7132cb8cefc2534077c8be9245dd9.jpg,val,Chickenpox,BlurDetected
+skin_cls\val\Eczema\eczema-face-7.jpg,val,Eczema,Exact Duplicate of skin_cls\train\Eczema\eczema-ears-5.jpg
+skin_cls\val\Eczema\eczema-leg-1.jpg,val,Eczema,Exact Duplicate of skin_cls\train\Eczema\eczema-chronic-8.jpg
+skin_cls\val\Eczema\eczema-nummular-16.jpg,val,Eczema,Exact Duplicate of skin_cls\train\Eczema\eczema-arms-14.jpg
+skin_cls\val\Ringworm\aug_0_f017-012-9780323244756.jpg,val,Ringworm,BlurDetected
+skin_cls\val\Ringworm\aug_0_f017-012-9780323244756.jpg,val,Ringworm,HighBrightness
+skin_cls\val\Ringworm\aug_0_f017-012-9780323244756.jpg,val,Ringworm,SevereOverexposure
+skin_cls\val\Ringworm\aug_0_ringworm-on-neck.jpg,val,Ringworm,BlurDetected
+skin_cls\val\Ringworm\Pasted image (105).png,val,Ringworm,Exact Duplicate of skin_cls\train\Ringworm\Pasted image (106).png
+skin_cls\val\Ringworm\Pasted image (132).png,val,Ringworm,Exact Duplicate of skin_cls\train\Ringworm\Pasted image (131).png
+skin_cls\val\Ringworm\Pasted image (139).png,val,Ringworm,Exact Duplicate of skin_cls\train\Ringworm\Pasted image (142).png
+skin_cls\test\Chickenpox\CHP_05_01_7_jpg.rf.c2e6a3a82105b616d1ad8e7714e66675.jpg,test,Chickenpox,LowSaturation
+skin_cls\test\Chickenpox\CHP_10_01_5_jpg.rf.224fb588a8304cc28fd58b5bd2ce8407.jpg,test,Chickenpox,SevereOverexposure
+skin_cls\test\Chickenpox\CHP_10_01_6_jpg.rf.f24429c0176f4f8ddc2b0abab6849e40.jpg,test,Chickenpox,HighBrightness
+skin_cls\test\Chickenpox\CHP_10_01_6_jpg.rf.f24429c0176f4f8ddc2b0abab6849e40.jpg,test,Chickenpox,SevereOverexposure
+skin_cls\test\Chickenpox\CHP_10_01_7_jpg.rf.d4fee60ca35dd00de544ee93fd340789.jpg,test,Chickenpox,SevereOverexposure
+skin_cls\test\Chickenpox\CHP_11_01_12_jpg.rf.f0fac6b89ba17cbb59f9952833f3e5b4.jpg,test,Chickenpox,BlurDetected
+skin_cls\test\Chickenpox\CHP_13_01_12_jpg.rf.eae8acfb0792e0873e031e23ec4f015b.jpg,test,Chickenpox,BlurDetected
+skin_cls\test\Chickenpox\CHP_19_01_7_jpg.rf.0d9e565825fb4d269fd68a29efc5627a.jpg,test,Chickenpox,LowSaturation
+skin_cls\test\Chickenpox\CHP_21_01_12_jpg.rf.6154683f665d6f58431cb419615dd77e.jpg,test,Chickenpox,BlurDetected
+skin_cls\test\Chickenpox\CHP_23_01_12_jpg.rf.cb0456bf4989c28bdd054c68161712aa.jpg,test,Chickenpox,BlurDetected
+skin_cls\test\Chickenpox\CHP_27_01_12_jpg.rf.39b4ffd9a6dc505d48b59f25e2da4402.jpg,test,Chickenpox,BlurDetected
+skin_cls\test\Chickenpox\CHP_46_01_12_jpg.rf.3ad4d25fa80118f398f259a369c9560b.jpg,test,Chickenpox,BlurDetected
+skin_cls\test\Chickenpox\CHP_47_01_12_jpg.rf.f7b8c67804e9d742913a6e2feecf3599.jpg,test,Chickenpox,BlurDetected
+skin_cls\test\Eczema\eczema-hand-16.jpg,test,Eczema,Exact Duplicate of skin_cls\val\Acne\acne-cystic-2.jpg
+skin_cls\test\Eczema\eczema-leg-5.jpg,test,Eczema,Exact Duplicate of skin_cls\train\Eczema\eczema-chronic-21.jpg
+skin_cls\test\Ringworm\aug_0_pha-259018.jpg,test,Ringworm,SevereOverexposure
+skin_cls\test\Ringworm\aug_0_Rid-of-Ringworm-HS001.jpg,test,Ringworm,BlurDetected
+skin_cls\test\Ringworm\Pasted image (162).png,test,Ringworm,Exact Duplicate of skin_cls\train\Ringworm\Pasted image (109).png
+skin_cls\test\Ringworm\Pasted image (17).png,test,Ringworm,Exact Duplicate of skin_cls\train\Ringworm\Pasted image (19).png
+skin_cls\test\Ringworm\Pasted image (188).png,test,Ringworm,Exact Duplicate of skin_cls\train\Ringworm\Pasted image (197).png

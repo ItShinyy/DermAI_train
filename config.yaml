@@ -1,0 +1,94 @@
+quality:
+  min_width: 100
+  min_height: 100
+  min_blur_variance: 5.0
+  min_brightness: 5.0
+  max_brightness: 250.0
+  min_contrast: 5.0
+  min_saturation: 2.0
+  min_aspect_ratio: 0.2
+  max_aspect_ratio: 5.0
+  max_underexposed_ratio: 0.90
+  max_overexposed_ratio: 0.80
+
+app:
+  model_path: "runs/classify/YOLO26s_Redata/weights/best.pt"
+  img_size: 224
+
+skin_validation:
+  model_path: "" # Leave empty to safely disable Stage 2 until model is ready
+  threshold: 0.85
+
+ood_detection:
+  reference_file: "reference_features.npz"
+  # Set to null or comment out to use the auto-learned threshold (2415.5)
+  # override_threshold: 99999.0
+
+calibration:
+  file_path: "temperature.json"
+
+thresholding:
+  # Raised to 0.85 to reject low-confidence predictions (after temperature calibration)
+  confidence_threshold: 0.85
+
+# ==========================================
+# TRAINING PIPELINE CONFIGURATIONS
+# ==========================================
+dataset:
+  path: "skin_cls"
+  img_size: 224
+
+cleaning:
+  # Uses the identical thresholds from the `quality` section above via assessment.py
+  remove_corrupted: true
+  remove_duplicates: true
+  report_imbalance: true
+  quarantine_dir: "skin_cls_quarantine"
+
+augmentation:
+  enabled: true
+  random_resized_crop:
+    scale: [0.8, 1.0]
+  horizontal_flip:
+    p: 0.5
+  affine:
+    scale: [0.8, 1.2]
+    translate_percent: 0.1
+    rotate: 15
+    p: 0.5
+  color_jitter:
+    brightness: 0.2
+    contrast: 0.2
+    saturation: 0.2
+    hue: 0.05
+    p: 0.5
+  gaussian_blur:
+    blur_limit: [3, 5]
+    p: 0.2
+  gauss_noise:
+    var_limit: [10.0, 50.0]
+    p: 0.2
+
+training:
+  epochs: 50
+  patience: 20
+  batch_size: 8
+  optimizer: "AdamW"
+  lr0: 0.001
+  cos_lr: true
+  warmup_epochs: 3
+  amp: auto
+  deterministic: true
+  seed: 42
+  project: "runs/classify"
+  name: "skin_yolo26s_v4"
+
+logging:
+  plots: true
+  save: true
+  verbose: true
+
+hardware:
+  device: "auto"
+  workers: 0
+  pin_memory: true

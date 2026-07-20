@@ -1,0 +1,8 @@
+{
+    "temperature": 1.7639490365982056,
+    "dataset_name": "val",
+    "model_version": "best.pt",
+    "timestamp": "2026-07-15T13:59:50.745317",
+    "nll": 0.10215756297111511,
+    "ece": 0.0
+}

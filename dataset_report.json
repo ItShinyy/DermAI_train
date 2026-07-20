@@ -1,0 +1,22 @@
+{
+    "total_images_scanned": 4681,
+    "total_issues_found": 183,
+    "class_distribution": {
+        "Acne": {
+            "count": 1125,
+            "ratio": 0.24
+        },
+        "Chickenpox": {
+            "count": 1181,
+            "ratio": 0.252
+        },
+        "Eczema": {
+            "count": 1257,
+            "ratio": 0.269
+        },
+        "Ringworm": {
+            "count": 1118,
+            "ratio": 0.239
+        }
+    }
+}
